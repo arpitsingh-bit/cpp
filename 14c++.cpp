@@ -11,14 +11,14 @@ int main()
     {
         reverse = reverse*10+(i%10);
     }
-    cout<<reverse;
+    cout<<"reverse of number is "<<reverse<<"\n";
     if(temp==reverse)
     {
-        cout<<"given number is palindrome";
+        cout<<temp<<" is palindrome"; 
 
     }
     else{
-        cout<<"not a paindrome";
+        cout<<temp<<" not a paindrome";
 
     }
     return 0;
