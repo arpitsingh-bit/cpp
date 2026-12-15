@@ -1,0 +1,17 @@
+//binary to decimal conversion
+#include <iostream>
+
+int main() {
+    long long binary;
+    std::cout << "Enter a binary number: ";
+    std::cin >> binary;
+
+    int decimal = 0;
+    for (int base = 1; binary > 0; binary /= 10, base *= 2) {
+        decimal += (binary % 10) * base;
+    }
+
+    std::cout << "Decimal: " << decimal << std::endl;
+    return 0;
+}
+
