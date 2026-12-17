@@ -1,8 +1,8 @@
 class Solution {
 public:
     int mySqrt(int x) {
-        int i = 1;
-        while(i<=x/i)
+        long long i = 1;
+        while(i*i<=x)
         {
         
             
