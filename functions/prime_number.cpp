@@ -9,7 +9,7 @@ int main()
     int x = prime_check(n,n/2);
     if(x==1)
     {
-        cout<<" enterd number is prime ";
+        cout<<" entered number is prime ";
 
     }
     else{
